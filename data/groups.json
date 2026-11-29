@@ -1,5 +1,24 @@
 [
   {
+    "id": "design-systems-figma-component-hub-reddit-10",
+    "title": "r/typography Type & Font Systems",
+    "platform": "Reddit",
+    "category": "Typography",
+    "memberCount": "95,000+ members",
+    "description": "Variable fonts, optical sizing, baseline grids, modular scales, and international font legibility.",
+    "joinUrl": "https://www.reddit.com/r/typography/",
+    "tags": [
+      "typography",
+      "fonts",
+      "legibility",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "design-systems-figma-component-hub-reddit-9",
     "title": "r/css Cascading Style Sheets",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -776,24 +795,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "design-systems-figma-component-hub-reddit-10",
-    "title": "r/typography Type & Font Systems",
-    "platform": "Reddit",
-    "category": "Typography",
-    "memberCount": "95,000+ members",
-    "description": "Variable fonts, optical sizing, baseline grids, modular scales, and international font legibility.",
-    "joinUrl": "https://www.reddit.com/r/typography/",
-    "tags": [
-      "typography",
-      "fonts",
-      "legibility",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "design-systems-figma-component-hub-reddit-11",
