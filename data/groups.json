@@ -1,5 +1,24 @@
 [
   {
+    "id": "design-systems-figma-component-hub-reddit-13",
+    "title": "r/UXDesign Professional Practice",
+    "platform": "Reddit",
+    "category": "UX Careers",
+    "memberCount": "180,000+ members",
+    "description": "Design critiques, portfolio presentation strategies, design system ROI, and enterprise design governance.",
+    "joinUrl": "https://www.reddit.com/r/UXDesign/",
+    "tags": [
+      "ux",
+      "careers",
+      "design-systems",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "design-systems-figma-component-hub-reddit-12",
     "title": "r/ProductManagement Product Alignment",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -833,24 +852,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "design-systems-figma-component-hub-reddit-13",
-    "title": "r/UXDesign Professional Practice",
-    "platform": "Reddit",
-    "category": "UX Careers",
-    "memberCount": "180,000+ members",
-    "description": "Design critiques, portfolio presentation strategies, design system ROI, and enterprise design governance.",
-    "joinUrl": "https://www.reddit.com/r/UXDesign/",
-    "tags": [
-      "ux",
-      "careers",
-      "design-systems",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "design-systems-figma-component-hub-reddit-14",
