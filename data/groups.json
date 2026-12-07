@@ -1,5 +1,24 @@
 [
   {
+    "id": "design-systems-figma-component-hub-reddit-14",
+    "title": "r/DesignSystems Design Token Ops",
+    "platform": "Reddit",
+    "category": "Design Systems",
+    "memberCount": "22,000+ members",
+    "description": "Multi-brand design token synchronization, Figma-to-code pipelines (Style Dictionary), and versioning.",
+    "joinUrl": "https://www.reddit.com/r/DesignSystems/",
+    "tags": [
+      "design-systems",
+      "tokens",
+      "architecture",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "design-systems-figma-component-hub-reddit-13",
     "title": "r/UXDesign Professional Practice",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -852,24 +871,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "design-systems-figma-component-hub-reddit-14",
-    "title": "r/DesignSystems Design Token Ops",
-    "platform": "Reddit",
-    "category": "Design Systems",
-    "memberCount": "22,000+ members",
-    "description": "Multi-brand design token synchronization, Figma-to-code pipelines (Style Dictionary), and versioning.",
-    "joinUrl": "https://www.reddit.com/r/DesignSystems/",
-    "tags": [
-      "design-systems",
-      "tokens",
-      "architecture",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "design-systems-figma-component-hub-reddit-15",
