@@ -1,5 +1,24 @@
 [
   {
+    "id": "design-systems-figma-component-hub-reddit-15",
+    "title": "r/UserExperienceDesign UX Crafts",
+    "platform": "Reddit",
+    "category": "UX Methodology",
+    "memberCount": "65,000+ members",
+    "description": "Card sorting experiments, tree testing, information architecture, and microcopy usability.",
+    "joinUrl": "https://www.reddit.com/r/UserExperienceDesign/",
+    "tags": [
+      "ux",
+      "architecture",
+      "testing",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "design-systems-figma-component-hub-reddit-14",
     "title": "r/DesignSystems Design Token Ops",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -871,24 +890,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "design-systems-figma-component-hub-reddit-15",
-    "title": "r/UserExperienceDesign UX Crafts",
-    "platform": "Reddit",
-    "category": "UX Methodology",
-    "memberCount": "65,000+ members",
-    "description": "Card sorting experiments, tree testing, information architecture, and microcopy usability.",
-    "joinUrl": "https://www.reddit.com/r/UserExperienceDesign/",
-    "tags": [
-      "ux",
-      "architecture",
-      "testing",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "design-systems-figma-component-hub-discord-17",
