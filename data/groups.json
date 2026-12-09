@@ -1,5 +1,23 @@
 [
   {
+    "id": "design-systems-figma-component-hub-discord-17",
+    "title": "Design Buddies Global Discord",
+    "platform": "Discord",
+    "category": "Design Community",
+    "memberCount": "64,000+ members",
+    "description": "Inclusive global design community hosting workshops, portfolio reviews, and design system events.",
+    "joinUrl": "https://discord.gg/designbuddies",
+    "tags": [
+      "design",
+      "portfolio",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "design-systems-figma-component-hub-reddit-15",
     "title": "r/UserExperienceDesign UX Crafts",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -890,23 +908,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "design-systems-figma-component-hub-discord-17",
-    "title": "Design Buddies Global Discord",
-    "platform": "Discord",
-    "category": "Design Community",
-    "memberCount": "64,000+ members",
-    "description": "Inclusive global design community hosting workshops, portfolio reviews, and design system events.",
-    "joinUrl": "https://discord.gg/designbuddies",
-    "tags": [
-      "design",
-      "portfolio",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "design-systems-figma-component-hub-discord-18",
